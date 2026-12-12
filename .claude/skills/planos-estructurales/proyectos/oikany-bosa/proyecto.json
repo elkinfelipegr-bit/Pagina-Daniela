@@ -1,24 +1,53 @@
 {
   "codigo": "OIKANY-BOSA",
   "rotulo": {
-    "ARCHIVO": "OIKANY-BOSA-EST.dwg", "FORMATO": "A1", "PROYECTO": "EDIFICACIÓN OIKANY - BOSA",
-    "UBICACION": "BOSA - BOGOTÁ D.C.", "ESPECIALIDAD": "ESTRUCTURAL", "FECHA": "2026-12-12", "REV": "0",
-    "R1_REV": "0", "R1_FECHA": "2026-12-12", "R1_DESC": "EMITIDO PARA REVISIÓN"
+    "ARCHIVO": "OIKANY-BOSA-EST.dwg",
+    "FORMATO": "A1",
+    "PROYECTO": "EDIFICACIÓN OIKANY - BOSA",
+    "UBICACION": "BOSA - BOGOTÁ D.C.",
+    "ESPECIALIDAD": "ESTRUCTURAL",
+    "FECHA": "2026-12-12",
+    "REV": "0",
+    "R1_REV": "0",
+    "R1_FECHA": "2026-12-12",
+    "R1_DESC": "EMITIDO PARA REVISIÓN"
   },
-  "z_fundacion": -1.50,
-  "zapata": {"nombre": "Z-1", "L": 1.40, "B": 1.40, "h": 0.30, "ref": "9#4 c/.16"},
-  "amarre": {"nombre": "VA", "b": 0.30, "h": 0.30, "ref": "4#4", "s": 0.15, "z_sup": -0.20},
-  "columna": {"s_centro": 0.20},
-  "losa": {"e": 0.15, "inf": "#3 c/.25", "sup": "#3 c/.25", "rotulo": "PLACA MACIZA e=0.15 — Ver detalle EST-103"},
+  "z_fundacion": -1.5,
+  "zapata": {
+    "nombre": "Z-1",
+    "L": 1.4,
+    "B": 1.4,
+    "h": 0.3,
+    "ref": "9#4 c/.16"
+  },
+  "amarre": {
+    "nombre": "VA",
+    "b": 0.3,
+    "h": 0.3,
+    "ref": "4#4",
+    "s": 0.15,
+    "z_sup": -0.2
+  },
+  "columna": {
+    "s_centro": 0.2
+  },
+  "losa": {
+    "e": 0.15,
+    "inf": "#3 c/.25",
+    "sup": "#3 c/.25",
+    "rotulo": "PLACA MACIZA e=0.15 — Ver detalle EST-103"
+  },
   "despieces_por_columna": 7,
   "notas_generales": "1. Diseño según NSR-10. Sistema estructural: pórticos de concreto reforzado con capacidad moderada de disipación de energía (DMO). Modelo ETABS OIKANY-BOSA VF.\\P2. Concreto f'c = 21 MPa en zapatas, vigas, columnas y placas. Acero de refuerzo fy = 420 MPa (corrugado). Solado f'c = 14 MPa.\\P3. Esfuerzo admisible del suelo: 158.9 kPa (verificar con el estudio de suelos). Cota de fundación N-1.50 bajo N±0.00 (verificar en obra).\\P4. Recubrimientos: zapatas 7.5 cm, vigas y columnas 4 cm, placas 2.5 cm.\\P5. Traslapos clase B: #3 0.55, #4 0.75, #5 0.95, #6 1.10 m. Longitud máxima de barra 6.0 m. En vigas los empalmes de barras superiores van en el tercio central de la luz y los de las inferiores fuera de la zona de confinamiento (2h desde la cara del apoyo). En columnas, en la mitad central de la altura libre.\\P6. Ganchos estándar de 90° (12 db, mín. 0.20 m). Estribos con ganchos sísmicos de 135° y extensión 6 db ≥ 75 mm.\\P7. Todas las medidas se verifican en obra contra el proyecto arquitectónico.",
   "notas_planta": "Columnas C1 a C13 de 0.40x0.40 (achurado). Vigas V-n de 0.30x0.45 según despiece (EST-104 y siguientes); entre paréntesis la sección. Las etiquetas Bn y Cn coinciden con el modelo ETABS. Placa maciza e=0.15 en todos los niveles; vacíos marcados con X (escalera y doble altura). Niveles de placa: N+3.60, N+6.30 y N+9.00 (parte superior de la placa).",
   "notas_detalles": "1. Placa maciza e=0.15: refuerzo mínimo por retracción y temperatura (ρ = 0.0018 · b · h = 2.70 cm²/m → #3 c/.25). VERIFICAR con el diseño de placa del Excel (hoja 'losa').\\P2. Escalera: tramo típico con los datos de la hoja 'Escalera con descanso' (altura de piso 2.70 m, 15 contrahuellas). Para el primer piso (3.60 m) se requieren 20 contrahuellas de 0.18.\\P3. Columnetas de confinamiento para muros de mampostería no estructural (hoja 'Muros Mampos'): fachada 2#4, particiones 2#3, conector 1#4 a la placa o viga. Junta sísmica mínima 0.09 m con predios vecinos.",
   "notas_despiece": "Despieces generados de los ejes continuos del modelo. Bastones (magenta) donde el diseño exige más barras que las corridas. Estribos #3 con zonas de confinamiento 2h = 0.90 m desde la cara de cada apoyo (d/4 → c/.10) y c/.20 (d/2) en el centro; primer estribo a 0.05 m. Cartilla completa en el archivo CSV adjunto.",
   "avisos": [
-    "Hoja 'Tipo de zapatas' corresponde a otro modelo (9 apoyos 1-A…3-C, columnas 0.30x0.30, P servicio máx. 205 kN). El modelo VF tiene 13 columnas 0.40x0.40 y carga muerta en base de hasta 342 kN (C10). Z-1 1.40x1.40 se dibuja tal como está en el Excel pero DEBE re-verificarse.",
-    "COL T1: el tramo de cubierta pide ρ=1.57 % (12#5 + 2#3 en el cálculo K19; 12#5 + 2#4 en el resumen I9) mientras los pisos inferiores piden 8#5. Se dibuja 12#5 + 2#3 (cálculo); confirmar cuál es el correcto o si es un residuo de la plantilla.",
-    "Vigas de amarre VA 0.30x0.30 4#4 E#3 c/.15 y cota de fundación N-1.50: supuestos de dibujo (no están en el Excel).",
-    "Placa maciza 15 cm: se dibuja refuerzo mínimo #3 c/.25 en ambas caras; la hoja 'losa' del Excel analiza h=0.20 m."
+    "PENDIENTE (usuario): diseño de zapatas para el modelo VF. La hoja 'Tipo de zapatas' actual es de otro modelo; Z-1 1.40x1.40 es provisional.",
+    "PENDIENTE (usuario): vigas de amarre y cota de fundación llegan con las zapatas. VA 0.30x0.30 4#4 E#3 c/.15 y N-1.50 son provisionales.",
+    "PENDIENTE (usuario): diseño de la losa. #3 c/.25 en ambas caras es provisional."
+  ],
+  "decisiones": [
+    "COL T1 cubierta: confirmado por el usuario 12#5 + 2#3 (2026-12-12)."
   ]
 }
