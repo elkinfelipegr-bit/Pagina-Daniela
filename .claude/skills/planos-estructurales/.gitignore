@@ -1,0 +1,5 @@
+# datos personales del rótulo (nombres, matrículas, cliente): NO versionar (repo público)
+rotulo*.json
+__pycache__/
+*.pyc
+salida/
