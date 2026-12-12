@@ -1,0 +1,9 @@
+{
+  "NUM_PROYECTO": "AE-2026-000",
+  "CLIENTE": "Nombre del cliente",
+  "DISENO": "Iniciales", "MAT_DISENO": "M.P ...",
+  "DIBUJO": "Iniciales", "MAT_DIBUJO": "M.P ...",
+  "REVISO": "Iniciales", "MAT_REVISO": "M.P ...",
+  "APROBO": "Iniciales", "MAT_APROBO": "M.P ...",
+  "R1_ELAB": "Iniciales", "R1_APROB": "Iniciales"
+}
